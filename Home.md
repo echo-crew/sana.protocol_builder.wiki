@@ -1,8 +1,10 @@
-Connect to psql:
+## Connect to psql:
 `psql sample_db_user  -h 127.0.0.1 -d sample_db_name`
 
+## Starting server
+https://github.com/SanaMobile/sana.protocol_builder/wiki/Setting-Up-Development-Environment-Guide
 
-Adding a new Concept:
+## Adding a new Concept:
 1. run `python manage.py createsuperuser` to create a new admin user
 2. go to [http://localhost:8000/admin/](http://localhost:8000/admin/)
 3. Click on the `Add` link on the `Concepts` row
