@@ -1,3 +1,6 @@
+## Setting Up the Project
+https://github.com/SanaMobile/sana.protocol_builder/wiki/Setting-Up-Development-Environment-Guide
+
 ## Connect to psql:
 `psql sample_db_user  -h 127.0.0.1 -d sample_db_name`
 
